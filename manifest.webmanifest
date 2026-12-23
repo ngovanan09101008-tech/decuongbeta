@@ -1,0 +1,26 @@
+{
+  "name": "Đề Cương Trắc Nghiệm — Xáo Đề & 4 Mã Đề",
+  "short_name": "Xáo Đề Thi",
+  "description": "Tải file đề cương Word/PDF lên để tạo bảng trắc nghiệm tương tác trên điện thoại, xáo câu hỏi, tráo A/B/C/D và lập ngẫu nhiên 4 mã đề.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1E40AF",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
